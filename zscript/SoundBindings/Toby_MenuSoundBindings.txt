@@ -434,6 +434,10 @@
 {"EventType":"OptionChanged", "CurrentMenuName":"TOBY_MOD_OPTIONS", "CurrentMenuItemOptionName":"$TOBY_TARGET_DETECTOR_ANNOUNCE_TARGETS_TOGGLE", "SoundToPlay":"menu/controls/toggletarget"}
 {"EventType":"OptionChanged", "CurrentMenuName":"TOBY_MOD_OPTIONS", "CurrentMenuItemOptionName":"$TOBY_NO_RADIUS_DAMAGE_TOGGLE", "SoundToPlay":"menu/controls/noraddmg"}
 {"EventType":"OptionChanged", "CurrentMenuName":"TOBY_MOD_OPTIONS", "CurrentMenuItemOptionName":"$TOBY_NO_RADIUS_DAMAGE_ENABLED_BY_DEFAULT", "SoundToPlay":"menu/controls/raddmgdefault"}
+{"EventType":"OptionChanged", "CurrentMenuName":"TOBY_MOD_OPTIONS", "CurrentMenuItemOptionName":"Crusher Detector Settings", "SoundToPlay":"menu/tobyopt/crusherdetection"}
+{"EventType":"OptionChanged", "CurrentMenuName":"TobyCrusherOptions", "CurrentMenuItemOptionName":"Overhead Crusher Alert", "SoundToPlay":"menu/tobyopt/overheadalert"}
+{"EventType":"OptionChanged", "CurrentMenuName":"TobyCrusherOptions", "CurrentMenuItemOptionName":"Alert Volume", "SoundToPlay":"menu/tobyopt/alertvolume"}
+{"EventType":"OptionChanged", "CurrentMenuName":"TobyCrusherOptions", "CurrentMenuItemOptionName":"Proximity Pitch Scaling", "SoundToPlay":"menu/tobyopt/pitch"}
 
 
 //MOUSE MENU
@@ -876,6 +880,9 @@
 {"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Drop-Off Detection", "SoundToPlay":"menu/sounddir/acc/dropoff"}
 {"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Proximity Detection", "SoundToPlay":"menu/sounddir/acc/proxydetect"}
 {"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Hurtfloor Detection", "SoundToPlay":"menu/sounddir/acc/hurtfloor"}
+{"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Crusher Detection - Ascending", "SoundToPlay":"menu/sounddir/acc/crushup"}
+{"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Crusher Detection - Descending", "SoundToPlay":"menu/sounddir/acc/crushdown"}
+{"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Incoming Crusher Alert", "SoundToPlay":"menu/sounddir/acc/crushalert"}
 {"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Targeter Detection - Monster", "SoundToPlay":"menu/sounddir/acc/monsdetect"}
 {"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Targeter Detection - Explosive Barrel", "SoundToPlay":"menu/sounddir/acc/barreldetect"}
 {"EventType":"OptionChanged", "CurrentMenuName":"AccSounds", "CurrentMenuItemOptionName":"Targeter Detection - Player", "SoundToPlay":"menu/sounddir/acc/playerdetect"}

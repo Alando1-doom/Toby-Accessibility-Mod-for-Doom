@@ -72,3 +72,9 @@ user int Toby_hm_volume = 100;
 
 user noarchive int Toby_hm_bridge_damage;
 user noarchive int Toby_hm_bridge_hitmarker;
+
+
+//Crusher Detection System
+user bool toby_crusher_alert_enable = true;
+user float toby_crusher_alert_vol = 1.0;
+user bool toby_crusher_alert_pitch = true;

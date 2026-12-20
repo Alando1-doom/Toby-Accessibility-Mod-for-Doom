@@ -44,6 +44,15 @@ $volume menu/sounddir/acc/hitmarkerkill	      0.85
 menu/sounddir/acc/full					"sounds/Menus/SoundDirectory/AccMenu/InvFull.ogg"
 $volume menu/sounddir/acc/full	      0.85
 
+menu/sounddir/acc/crushup			"sounds/Menus/SoundDirectory/AccMenu/CrusherDetection_Up.ogg"
+$volume menu/sounddir/acc/crushup	      0.85
+
+menu/sounddir/acc/crushdown		"sounds/Menus/SoundDirectory/AccMenu/CrusherDetection_Down.ogg"
+$volume menu/sounddir/acc/crushdown	      0.85
+
+menu/sounddir/acc/crushalert			"sounds/Menus/SoundDirectory/AccMenu/CrusherAlert.ogg"
+$volume menu/sounddir/acc/crushalert	      0.85
+
 
 //Decoration Sounds - Announced decoration names will be referenced using SNDINFO.decorations
 menu/sounddir/decorations			"sounds/Menus/SoundDirectory/DecoSounds.ogg"

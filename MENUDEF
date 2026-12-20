@@ -232,3 +232,19 @@ OptionValue "toby_no_radius_damage"
     1, "Disabled"
     2, "Enabled"
 }
+
+AddOptionMenu "toby_mod_options"
+{
+    StaticText ""
+	StaticText "Crusher Detection", "Gold"
+    Submenu "Crusher Detector Settings", "TobyCrusherOptions"
+}
+
+OptionMenu "TobyCrusherOptions"
+{
+    Title "Crusher Detector Settings"
+    
+    Option "Overhead Crusher Alert", "toby_crusher_alert_enable", "OnOff"
+    Slider "Alert Volume", "toby_crusher_alert_vol", 0.0, 2.0, 0.1, 1
+    Option "Proximity Pitch Scaling", "toby_crusher_alert_pitch", "OnOff"
+}

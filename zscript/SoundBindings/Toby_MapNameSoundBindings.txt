@@ -403,47 +403,67 @@
 
 
 //Toby Doom Mega Deluxe Map Pack - MD5: c1bdcb0a94319e3a96aff78d55f90154
-//TOBY DOOM1 MAPS
+//TOBY DOOM1 MAPS - V10.0 updates Included
 //MAP01 - Hangar
 {"Checksum":"06a0b36235ca342b77bd79a29c4852f5", "SoundToPlay":"map/toby/hangar"}
+{"Checksum":"ce77793445bd3145d662a56f8b0b7801", "SoundToPlay":"map/toby/hangar"}
 //MAP02 - Command Center
 {"Checksum":"2888e66a7db27b0b3f63bc457c3f8154", "SoundToPlay":"map/toby/commandcenter"}
+{"Checksum":"95d620406532585ec009beedc1594caa", "SoundToPlay":"map/toby/commandcenter"}
 //MAP03 - Nuclear Plant
 {"Checksum":"e016b9e1c6e5cb30a747a8f7d002a503", "SoundToPlay":"map/toby/nuclearplant"}
+{"Checksum":"ca4088672efe9d612ef99b68fa629025", "SoundToPlay":"map/toby/nuclearplant"}
 //MAP04 - Toxin Refinery
 {"Checksum":"af0082077e45d4a295e8c59bdb452753", "SoundToPlay":"map/toby/toxinrefinery"}
+{"Checksum":"8e679888ebe76b99ab4f9b3190a9b355", "SoundToPlay":"map/toby/toxinrefinery"}
 //MAP05 - UAC Labs
 {"Checksum":"3452b61687d4723bb900aec70790f3bc", "SoundToPlay":"map/toby/uaclabs"}
+{"Checksum":"9cb45fcfb7568c56744eed4eeaacb06a", "SoundToPlay":"map/toby/uaclabs"}
 //MAP06 - Computer Station
 {"Checksum":"5278ea277a21d9ee98c0a225cc844bba", "SoundToPlay":"map/toby/computerstation"}
+{"Checksum":"4ce76704c8a93f0a3e2672731f7d40b3", "SoundToPlay":"map/toby/computerstation"}
 //MAP07 - The Anomaly
 {"Checksum":"ed9e1c97700a4fef6769fa1c937bac31", "SoundToPlay":"map/toby/theanomaly"}
+{"Checksum":"89f815f3fd4f0c5a875bd6d476a10808", "SoundToPlay":"map/toby/theanomaly"}
 //MAP08 - Deimos Anomaly
 {"Checksum":"f0cc0ca35db78cbfe0c76fad755bbef7", "SoundToPlay":"map/toby/deimosanomaly"}
+{"Checksum":"47e24c906c81dd51a3058777f24c9ddc", "SoundToPlay":"map/toby/deimosanomaly"}
 //MAP09 - Containment Area
 {"Checksum":"3ab7dff3a531918aff8cd0755c31556d", "SoundToPlay":"map/toby/containmentarea"}
+{"Checksum":"d05fd1ad4d994a4f168697e080d988b4", "SoundToPlay":"map/toby/containmentarea"}
 //MAP10 - Refinery
 {"Checksum":"3f0277e859b2d205b96b0958eb109e25", "SoundToPlay":"map/toby/refinery"}
+{"Checksum":"4d8c35ab3eb6d866694cf26cb5acc684", "SoundToPlay":"map/toby/refinery"}
 //MAP11 - Deimos Labs
 {"Checksum":"89a44d2885b3c4059bfb325f78cddc57", "SoundToPlay":"map/toby/deimoslabs"}
+{"Checksum":"a0b5a28b2dee3cba6d3abb483595d052", "SoundToPlay":"map/toby/deimoslabs"}
 //MAP12 - Halls of the Doomed
 {"Checksum":"ecb4d0d9c05fd26bdd5fbc52d95c2fd9", "SoundToPlay":"map/toby/hallsofthedoomed"}
+{"Checksum":"a50950935481903c84180764c6493855", "SoundToPlay":"map/toby/hallsofthedoomed"}
 //MAP13 - Spawning Vats
 {"Checksum":"6ae5582a6a70de7307e4e32eb72a8dad", "SoundToPlay":"map/toby/spawningvats"}
+{"Checksum":"56f41493831651a29c1fbad308f626c7", "SoundToPlay":"map/toby/spawningvats"}
 //MAP14 - Tower of Babel
 {"Checksum":"f5abdf94dd9334dcd6db9050b163a591", "SoundToPlay":"map/toby/towerofbabel"}
+{"Checksum":"f0d17772c6ce8550198a778c6b3a2417", "SoundToPlay":"map/toby/towerofbabel"}
 //MAP15 - Hell's Keep
 {"Checksum":"67474f1623e294fedc503f7ef062966e", "SoundToPlay":"map/toby/hellskeep"}
+{"Checksum":"c3898ea5a9d6c868da24fe3316da8daa", "SoundToPlay":"map/toby/hellskeep"}
 //MAP16 - Slough of Despair
 {"Checksum":"90a3542601e47f13cf97522c04422150", "SoundToPlay":"map/toby/sloughofdespair"}
+{"Checksum":"1a5b9f68a23236cd1ca4c513c83fb2f2", "SoundToPlay":"map/toby/sloughofdespair"}
 //MAP17 - Pandemonium
 {"Checksum":"f0d0b2c615573cfe402ec17622d85b4f", "SoundToPlay":"map/toby/pandemoneum"}
+{"Checksum":"d850e49ddfa85ff99dfad742e078ec6c", "SoundToPlay":"map/toby/pandemoneum"}
 //MAP18 - House of Pain
 {"Checksum":"cc6625347792e3372031abb060128ba7", "SoundToPlay":"map/toby/houseofpain"}
+{"Checksum":"0d9b78ce0b1698bd6a3e77b62d787fef", "SoundToPlay":"map/toby/houseofpain"}
 //MAP19 - Unholy Cathedral
 {"Checksum":"728dc9140b990e5c00fa6e6bf4d0ef26", "SoundToPlay":"map/toby/unholycathedral"}
+{"Checksum":"76efe484cccb3f910cbb4bccdb258297", "SoundToPlay":"map/toby/unholycathedral"}
 //MAP20 - City of Dis
 {"Checksum":"2e9ba38a2d81f5877f251d689f0ffe79", "SoundToPlay":"map/toby/cityofdis"}
+{"Checksum":"1aa2a8c2de6dd2196d1026349dd60bed", "SoundToPlay":"map/toby/cityofdis"}
 
 //TOBY DOOM 2 MAPS
 // MAP21 - Entryway
