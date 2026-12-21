@@ -83,6 +83,10 @@ version "4.6"
 #include "zscript/TargetDetector/Toby_TargetDetectorStaticHandler.zs"
 #include "zscript/TargetDetector/Toby_TargetDetectorHandler.zs"
 
+//Crusher Detector - With Pitch Shift Alert
+#include "zscript/CrusherDetector/Toby_CrusherDetectorHandler_Adv.zs"
+#include "zscript/CrusherDetector/Toby_CrusherSoundEmitter_Adv.zs"
+
 //Map announcements
 #include "zscript/MapAnnouncements/Toby_MapAnnouncementManager.zs"
 #include "zscript/MapAnnouncements/Toby_MapAnnouncementEntry.zs"

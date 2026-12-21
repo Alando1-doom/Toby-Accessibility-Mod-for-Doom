@@ -24,4 +24,5 @@ GameInfo
     AddEventHandlers = "Toby_StepEventHandler"
     AddEventHandlers = "Toby_ElevationTonesHandler"
     AddEventHandlers = "Toby_WeaponAndItemMenuHandler"
+	AddEventHandlers = "Toby_CrusherDetectorHandler"
 }

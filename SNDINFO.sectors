@@ -1,3 +1,10 @@
 plats/crush				"sounds/Environment/CRUSHER.wav"
 plats/crushstart		"sounds/Environment/CRSHSTRT.wav"
 plats/crushstop		"sounds/Environment/CRSHSTOP.wav"
+
+//Crusher Detection Sounds
+crusher/up			"sounds/Environment/CrushUp.wav"
+crusher/down		"sounds/Environment/CrushDown.wav"
+crusher/alert_up			"sounds/Environment/CrushAlertUp.wav"
+crusher/alert_down		"sounds/Environment/CrushAlertDown.wav"
+crusher/impact		"sounds/Environment/CRSHSTOP.wav"

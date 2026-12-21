@@ -1261,3 +1261,12 @@ menu/tobyopt/hurtfloor						"sounds/Menus/TobyOptions/ToggleHurtfloor.ogg"
 $volume menu/tobyopt/hurtfloor	      0.75
 menu/tobyopt/hurtfloorenabled			"sounds/Menus/TobyOptions/HurtfloorEnabled.ogg"
 $volume menu/tobyopt/hurtfloorenabled	      0.75
+
+menu/tobyopt/crusherdetection			"sounds/Menus/TobyOptions/CrusherDetectorSettings.ogg"
+$volume menu/tobyopt/crusherdetection	      0.75
+menu/tobyopt/overheadalert				"sounds/Menus/TobyOptions/OverheadAlert.ogg"
+$volume menu/tobyopt/overheadalert	      0.75
+menu/tobyopt/alertvolume					"sounds/Menus/TobyOptions/AlertVolume.ogg"
+$volume menu/tobyopt/alertvolume	      0.75
+menu/tobyopt/pitch								"sounds/Menus/TobyOptions/PitchScale.ogg"
+$volume menu/tobyopt/pitch	      0.75
